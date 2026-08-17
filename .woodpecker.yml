@@ -1,0 +1,15 @@
+when:
+  event: manual
+
+priority: 9
+skip_clone: true
+
+labels:
+  demo: c4
+
+steps:
+  - name: waiting-demo
+    image: alpine
+    commands:
+      - echo "C4 scheduler demo"
+      - sleep 30
