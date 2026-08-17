@@ -9,7 +9,7 @@ labels:
 
 steps:
   - name: waiting-demo
-    image: alpine
+    image: bash
     commands:
       - echo "C4 scheduler demo"
       - sleep 30
