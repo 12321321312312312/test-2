@@ -5,7 +5,7 @@ priority: 9
 skip_clone: true
 
 labels:
-  demo: c4
+  demo: c3
 
 steps:
   - name: waiting-demo
