@@ -8,7 +8,7 @@ labels:
   demo: c3
 
 steps:
-  - name: waiting-demo
+  - name: R4-occupy-demo
     image: bash
     commands:
       - echo "C4 scheduler demo 构建中...."
