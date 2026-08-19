@@ -1,7 +1,7 @@
 when:
   event: manual
 
-priority: 9
+priority: 6
 skip_clone: true
 
 labels:
@@ -11,5 +11,5 @@ steps:
   - name: waiting-demo
     image: bash
     commands:
-      - echo "C4 scheduler demo"
-      - sleep 30
+      - echo "C4 scheduler demo 构建中...."
+      - sleep 40
